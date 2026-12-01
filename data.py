@@ -1,3 +1,6 @@
+import random
+
+
 def get_temperature():
     temperature = [12, 15, 20, 27, 10, 7, 8]
     return temperature
@@ -63,3 +66,9 @@ def get_events():
         "Du ramlade ner för trapporna",
         "Pele bakade paj för dig"
     ]
+
+def roll_dice():
+    rolls = []
+    for i in range(100):
+        rolls.append(random.randint(1, 6))
+    return rolls

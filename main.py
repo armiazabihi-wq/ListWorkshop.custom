@@ -52,7 +52,14 @@ print("Food:", data.get_food(), "Antal:", len(data.get_food()))
 print("Games:", data.get_games(), "Antal:", len(data.get_games()))
 print("Cities:", data.get_cities(), "Antal:", len(data.get_cities()))
 
+
 print("Slumpmässiga händelser (F1) ")
 events = data.get_events()
 for i in range(3):
     print("Händelse", i + 1 ":", random.choice(events))
+
+print("Dice kast 100 st (F3)")
+dice_rolls = data.roll_dice()
+for side in range(1, 7):
+    print("Antal", side, ":", dice_rolls.count(side))
+print("medelvärde dice kast:", round(cd.getMean(dice_rolls), 2))
