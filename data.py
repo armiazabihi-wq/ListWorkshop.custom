@@ -54,3 +54,12 @@ def get_drinks():
 def get_countries():
     countries = ["Sweden", "Finland", "Norway", "Denmark", "Iceland", "Germany"]
     return countries
+
+def get_events():
+    return [
+        "Det sker ett storm",
+        "Det börjar snöa",
+        "Du hittar en 100 lap!",
+        "Du ramlade ner för trapporna",
+        "Pele bakade paj för dig"
+    ]

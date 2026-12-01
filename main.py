@@ -1,6 +1,7 @@
 import data
 import show
 import calculateData as cd
+import random
 
 resultat = cd.getMean(data.get_temperature())
 
@@ -50,3 +51,8 @@ print("Countries:", data.get_countries(), "Antal:", len(data.get_countries()))
 print("Food:", data.get_food(), "Antal:", len(data.get_food()))
 print("Games:", data.get_games(), "Antal:", len(data.get_games()))
 print("Cities:", data.get_cities(), "Antal:", len(data.get_cities()))
+
+print("Slumpmässiga händelser (F1) ")
+events = data.get_events()
+for i in range(3):
+    print("Händelse", i + 1 ":", random.choice(events))
