@@ -72,3 +72,11 @@ def roll_dice():
     for i in range(100):
         rolls.append(random.randint(1, 6))
     return rolls
+
+def get_spelare():
+    players = []
+    for i in range(5):
+        name = input(f"Ge ett namn för spelare {i + 1}: ")
+        players.append(name)
+    random.shuffle(players)
+    return players

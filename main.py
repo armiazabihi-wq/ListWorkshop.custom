@@ -63,3 +63,8 @@ dice_rolls = data.roll_dice()
 for side in range(1, 7):
     print("Antal", side, ":", dice_rolls.count(side))
 print("medelvärde dice kast:", round(cd.getMean(dice_rolls), 2))
+
+print("Random turordning (F4)")
+players = data.get_spelare()
+for i, player in enumerate(players, start=1):
+    print(f"Spelare {i}: {player}")
